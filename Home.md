@@ -2,9 +2,9 @@
 # DAT076: Web-applikationer
 
 ## Vision
-Projektets mål är en sida på, eller tjänst med, vilken en användare kan anslå meddelanden, eller “händelser”, samt ta del och kommentera vad andra användare har anslagit. För att kunna använda sidan behöver användaren logga in.
+Projektets mål är en web-applikation som tillåter användare att via en web-sida anslå meddelanden, eller “händelser”, samt ta del och kommentera vad andra användare har anslagit. För att kunna använda tjänsten behöver användare logga in.
 
-Med andra ord ska sidan fylla en funktion som motsvarar Facebooks “vägg”, det vill säga ett slags meddelandeflöde.
+Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks “vägg”, det vill säga ett slags meddelandeflöde.
 
 ## Användningsfall:
 * En användare kan registrera sig, med i varje fall användarnamn och lösen, men möjligtvis även med e-post och annan data som till exempel för- och efternamn.
