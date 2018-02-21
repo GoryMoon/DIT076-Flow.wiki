@@ -38,7 +38,7 @@ CREATE TABLE comment {
 ```
 
 
-´´´java
+```java
 POST localhost:8080/register
 input {email:'eXAMPLE', password:'1234', usernick:''}
 output { id:'id' }
