@@ -1,44 +1,4 @@
-```sql
-CREATE TABLE users {
-	id INT, NOT NULL PRIMARY KEY AUTO_INCREMENT,
-	email VARCHAR(255) NOT NULL UNIQUE,
-	nick VARCHAR(255),
-	password VARCHAR(255) NOT NULL,
-        time DATETIME,
-}
-
-CREATE TABLE group {
-	id INT NOT NULL UNQIUE AUTOINCREMENT,
-	name VARCHAR(255) UNIQUE,
-	owner users,
-        time DATETIME,
-}
-
-CREATE TABLE users_in_group {
-        user users,
-        
-}
-
-
-CREATE TABLE post {
-	group
-	id INT NOT NULL UNIQUE AUTOINCREMENT,	
-        time DATETIME,
-	title VARCHAR(255) NOT NULL,
-	text VARCHAR(255) NOT NULL,
-}
-
-CREATE TABLE comment {
-	post 
-	id INT NOT NULL UNIQUE AUTOINCREMNET,
-	time DATETIME,
-	text VARCHAR(255) NOT NULL,
-}
-
-```
-
-
-```java
+```Server Client protocol
 POST localhost:8080/register
 input {email:'eXAMPLE', password:'1234', usernick:''}
 output { id:'id' }
@@ -47,7 +7,6 @@ output { id:'id' }
 POST localhost:8080/login
 input {email:'eXAMPLE@', password:'1234'}
 output { id:'id' }
-
 
 
 GET localhost:8080/posts/
@@ -119,3 +78,41 @@ input {}
 
 
 
+```sql
+CREATE TABLE users {
+	id INT, NOT NULL PRIMARY KEY AUTO_INCREMENT,
+	email VARCHAR(255) NOT NULL UNIQUE,
+	nick VARCHAR(255),
+	password VARCHAR(255) NOT NULL,
+        time DATETIME,
+}
+
+CREATE TABLE group {
+	id INT NOT NULL UNQIUE AUTOINCREMENT,
+	name VARCHAR(255) UNIQUE,
+	owner users,
+        time DATETIME,
+}
+
+CREATE TABLE users_in_group {
+        user users,
+        
+}
+
+
+CREATE TABLE post {
+	group
+	id INT NOT NULL UNIQUE AUTOINCREMENT,	
+        time DATETIME,
+	title VARCHAR(255) NOT NULL,
+	text VARCHAR(255) NOT NULL,
+}
+
+CREATE TABLE comment {
+	post 
+	id INT NOT NULL UNIQUE AUTOINCREMNET,
+	time DATETIME,
+	text VARCHAR(255) NOT NULL,
+}
+
+```
