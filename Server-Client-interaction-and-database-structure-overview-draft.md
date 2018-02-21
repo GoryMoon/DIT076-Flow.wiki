@@ -113,7 +113,7 @@ CREATE TABLE comment (
 CREATE TABLE groupMembership (
 	userId INT REFERENCES user(id),
 	groupId INT REFERENCES userGroup(id),
-	status INT NOT NULL, -- currently: 0 - invited, 1 - member
+	status INT NOT NULL, -- Currently: 0 - invited, 1 - member
 	PRIMARY KEY(userId, groupId)
 );
 
