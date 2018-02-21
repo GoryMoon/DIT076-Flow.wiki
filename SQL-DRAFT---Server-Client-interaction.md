@@ -1,3 +1,4 @@
+```sql
 CREATE TABLE users {
 	id INT, NOT NULL PRIMARY KEY AUTO_INCREMENT,
 	email VARCHAR(255) NOT NULL UNIQUE,
@@ -34,9 +35,10 @@ CREATE TABLE comment {
 	text VARCHAR(255) NOT NULL,
 }
 
+```
 
 
-
+´´´java
 POST localhost:8080/register
 input {email:'eXAMPLE', password:'1234', usernick:''}
 output { id:'id' }
@@ -112,7 +114,7 @@ output {groupid:''}
 DELETE localhost:8080/groups/
 input {}
 // 
-
+```
 
 
 
