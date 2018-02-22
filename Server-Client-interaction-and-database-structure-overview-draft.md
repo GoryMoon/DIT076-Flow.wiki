@@ -1,3 +1,5 @@
+Suggestion: reformat "DELETE localhost:8080/posts/hide" to "PUT localhost:8080/posts/"
+
 ```Server Client protocol
 POST localhost:8080/register
 input {email:'eXAMPLE', password:'1234', usernick:''}
