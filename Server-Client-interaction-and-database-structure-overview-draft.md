@@ -1,16 +1,17 @@
 Suggestion: reformat "DELETE localhost:8080/posts/hide" to "PUT localhost:8080/posts/"
 
 ```Server Client protocol
+// RegisterAccount
 POST localhost:8080/register
 input {email:'eXAMPLE', password:'1234', usernick:''}
 output { id:'id' }
 
-
+// LoginAccount
 POST localhost:8080/login
 input {email:'eXAMPLE@', password:'1234'}
 output { id:'id' }
 
-
+// RetrievePosts
 GET localhost:8080/posts/
 input {usedid:'', group:null, from:null, count:null}
 // usedid - id of user
@@ -26,14 +27,17 @@ output [{groupid:'', groupname:'', userid:'', usernick:'', posttitle:'', posttim
 // posttime - timestamp of when this was posted
 // posttext - Text body of post
 
+// SendPost
 POST localhost:8080/posts/
 input {userid:'', groupid:null, posttitle:'', posttext: ''}
 output {}
 
+// HidePost
 DELETE localhost:8080/posts/hide
 input {usedid:'', postid: ''}
 output {}
 
+// RetrieveComments
 GET localhost:8080/comments/
 input {userid:'', postid:'', from:null, count:null}
 // userid - id of user
@@ -48,15 +52,17 @@ output [{{postid, userid:'', usernick:'', commenttime:'', commentid:'', comment:
 // commentid - id of comment
 // comment - body of comment
 
+// SendComments
 POST localhost:8080/comments/
 input {userid:'', postid:'', commenttext:''}
 output {}
 
+// HideComment
 DELETE localhost:8080/comments/remove
 input {userid:'', commentid: ''}
 output {}
 
-
+// RetrieveGroups
 GET localhost:8080/groups/
 input {userid:'', search:'', from:null, count:null}
 // userid - find groups of which user is member of (if null, ignore group members)
@@ -66,12 +72,14 @@ output [{id:'', name:'', grouptime:''}, ...]
 // name - name of group
 // grouptime - time group was created
 
+// SendGroup
 POST localhost:8080/groups/
 input {userid:'', groupname:''}
 // userid - id of user
 // groupname : name of group
 output {groupid:''}
 
+// HideGroup
 DELETE localhost:8080/groups/
 input {}
 // 
