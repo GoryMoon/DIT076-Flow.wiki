@@ -4,12 +4,12 @@ Suggestion: reformat "DELETE localhost:8080/posts/hide" to "PUT localhost:8080/p
 // RegisterAccount
 POST localhost:8080/register
 input {email:'eXAMPLE', password:'1234', usernick:''}
-output { id:'id' }
+output { id:'id' } <= Vill vi ha tillbaka id verkligen och inte bara om registrering har lyckats eller misslyckats?
 
 // LoginAccount
 POST localhost:8080/login
 input {email:'eXAMPLE@', password:'1234'}
-output { id:'id' } <= Vill vi ha tillbaka id verkligen och inte bara om registrering har lyckats eller misslyckats?
+output { id:'id' }
 
 // RetrievePosts
 GET localhost:8080/posts/
