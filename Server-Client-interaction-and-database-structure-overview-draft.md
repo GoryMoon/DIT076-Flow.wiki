@@ -9,7 +9,7 @@ output { id:'id' }
 // LoginAccount
 POST localhost:8080/login
 input {email:'eXAMPLE@', password:'1234'}
-output { id:'id' }
+output { id:'id' } <= Vill vi ha tillbaka id verkligen och inte bara om registrering har lyckats eller misslyckats?
 
 // RetrievePosts
 GET localhost:8080/posts/
