@@ -26,6 +26,7 @@ CREATE TABLE comment (
 	id INT PRIMARY KEY AUTO_INCREMENT,
 	text VARCHAR(255) NOT NULL,
 	post INT NOT NULL REFERENCES post(id),
+	commenter INT NOT NULL REFERENCES user(id),
 	status INT NOT NULL, -- Currently: 0 - normal, 1 - censored (Show as "Removed")
 	time DATETIME NOT NULL
 );
