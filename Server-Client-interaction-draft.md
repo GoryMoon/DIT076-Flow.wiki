@@ -1,3 +1,4 @@
+```Server Client protocol
 Current HTTP Port configuration: 8080
 
 // Register user
@@ -73,3 +74,4 @@ input: URL Encoding ?name=x name&ownerId=(num)
 // ownerid - user id of the creator and owner of the group
 output: 201 Created
 	eller status: 403 Forbidden
+´´´
