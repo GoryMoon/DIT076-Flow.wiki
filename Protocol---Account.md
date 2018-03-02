@@ -31,7 +31,7 @@ output:	json [{
 ##################################################
 ##########  PUT ACCOUNT  (RELEASE) V1.0 ##########
 ##################################################
-GET localhost:8080/api/account/put/
+PUT localhost:8080/api/account/put/
 input:	json '{
 		"userid":"123",		// userid of editor			- 401 Not Implemented
 		"id":"123",		// id of account			- 401 Not Implemented
@@ -49,7 +49,7 @@ output:	json '{
 ##################################################
 ######### REGISTER ACCOUNT(RELEASE) V1.0 #########
 ##################################################
-GET localhost:8080/api/account/register/
+POST localhost:8080/api/account/register/
 input:	json '{
 		"email":"a@b.c",	// email of account			- 401 Not Implemented
 		"nick":"abc",		// nick of account			- 401 Not Implemented
