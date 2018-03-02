@@ -1,4 +1,3 @@
-``` as
 ##################################################
 ##########  GET ALL GROUP(S)      (DEV) ##########
 ##################################################
@@ -69,4 +68,34 @@ output:	json '{
 	}'
 	status: 200 OK
 ##################################################
-```
+
+##################################################
+##########  JOIN GROUP   (RELEASE) V1.0 ##########
+##################################################
+POST localhost:8080/api/group/join/
+input:	json '{
+		"userid":"123",		// id of user					- 401 Not Implemented
+		"id":"123",		// id of group					- 401 Not Implemented
+	}'
+output:	json '{
+		"memberid":"123",	// id of join request / accepted		- 401 Not Implemented
+		"status":"pending"	// status of request				- 401 Not Implemented
+	}'
+	status: 200 OK
+##################################################
+
+##################################################
+########## INVITE GROUP  (RELEASE) V1.0 ##########
+##################################################
+POST localhost:8080/api/group/invite/
+input:	json '{
+		"userid":"123",		// userid must be valid user and admin		- 401 Not Implemented
+		"inviteid":"123",	// id of invited user				- 401 Not Implemented
+		"id":"123",		// id of group					- 401 Not Implemented
+	}'
+output:	json '{
+		"memberid":"123",	// id of join request / accepted		- 401 Not Implemented
+		"status":"pending"	// status of request				- 401 Not Implemented
+	}'
+	status: 200 OK
+##################################################
