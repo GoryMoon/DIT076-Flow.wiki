@@ -12,7 +12,24 @@ output: json [{
 	}, ...] 
 	status: 200 OK
 ##################################################
-
+##################################################
+########## GET ACCOUNT(S)(RELEASE) V1.0 ##########
+##################################################
+GET localhost:8080/api/account/get/
+input:	json '{
+		"userid":"123",		// userid must be valid user			- 401 Not Implemented
+		"groupid":"123",	// user must be in group			- 401 Not Implemented
+		"id":"123",		// id of account must match			- 401 Not Implemented
+		"email":"a@b.c",	// email of account must contain		- 401 Not Implemented
+		"nick":"abc",		// nick of account must contain			- 401 Not Implemented
+		"count":"10"		// Max amount to get				- 401 Not Implemented
+	}'
+output:	json [{
+		"id":"123",		// id of user
+		"nick":"abc"		// nick of user
+	}, ...]
+	status: 200 OK
+##################################################
 ##################################################
 ########## LOGIN ACCOUNT (RELEASE) V1.0 ##########
 ##################################################
@@ -27,7 +44,6 @@ output:	json [{
 	}]
 	status: 200 OK
 ##################################################
-
 ##################################################
 ##########  PUT ACCOUNT  (RELEASE) V1.0 ##########
 ##################################################
@@ -45,7 +61,6 @@ output:	json '{
 	}'
 	status: 200 OK
 ##################################################
-
 ##################################################
 ######### REGISTER ACCOUNT(RELEASE) V1.0 #########
 ##################################################
