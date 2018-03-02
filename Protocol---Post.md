@@ -12,7 +12,8 @@ output: json [{
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
 		"time":timestamp	// timestamp of when it was posted
-	}, ...] och status: 200 OK
+	}, ...] 
+	status: 200 OK
 ##################################################
 
 ##################################################
