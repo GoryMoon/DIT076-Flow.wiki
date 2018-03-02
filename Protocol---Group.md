@@ -79,8 +79,8 @@ input:	json '{
 		"id":"123",		// id of group					- 401 Not Implemented
 	}'
 output:	json '{
-		"memberid":"123",	// id of join request / accepted		- 401 Not Implemented
-		"status":"pending"	// status of request				- 401 Not Implemented
+		"memberid":"123",	// id of join request / accepted
+		"status":"pending"	// status of request
 	}'
 	status: 200 OK
 ##################################################
@@ -95,8 +95,8 @@ input:	json '{
 		"id":"123",		// id of group					- 401 Not Implemented
 	}'
 output:	json '{
-		"memberid":"123",	// id of join request / accepted		- 401 Not Implemented
-		"status":"pending"	// status of request				- 401 Not Implemented
+		"memberid":"123",	// id of join request / accepted
+		"status":"pending"	// status of request
 	}'
 	status: 200 OK
 ##################################################
