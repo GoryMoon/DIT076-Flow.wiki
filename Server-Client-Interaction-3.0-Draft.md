@@ -3,7 +3,7 @@ Current HTTP Port configuration: 8080
 INPUT PROTOCOL: JSON
 OUTPUT PROTOCOL: JSON
 ```
-``` js
+``` as
 ##################################################
 ##########  GET ALL POST(S)       (DEV) ##########
 ##################################################
