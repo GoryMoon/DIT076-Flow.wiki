@@ -47,7 +47,7 @@ output:	json [{
 ##################################################
 ##########  PUT POST     (RELEASE) V1.0 ##########
 ##################################################
-GET localhost:8080/api/post/put/
+PUT localhost:8080/api/post/put/
 input:	json '{
 		"userid":"123",		// userid must be valid user and have authority	- 401 Not Implemented
 		"id":"123",		// id of post to modify				- 401 Not Implemented
@@ -70,7 +70,7 @@ output:	json '{
 ##################################################
 ##########  POST POST    (RELEASE) V1.0 ##########
 ##################################################
-GET localhost:8080/api/post/post/
+POST localhost:8080/api/post/post/
 input:	json '{
 		"userid":"123",		// userid must be valid user			- 401 Not Implemented
 		"groupid":"123",	// id of group the post will be posted in	- 401 Not Implemented
