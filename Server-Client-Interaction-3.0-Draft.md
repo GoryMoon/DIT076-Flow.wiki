@@ -9,8 +9,8 @@ For posts in global space, user group GLOBAL with id 0. (or null as id and serve
 If parameter is not implemented then any value other then null will result in 401 Not Implemented
 ```
 
-[PROTOCOL ACCOUNT](https://github.com/GoryMoon/DIT076-Flow/wiki/Protocol---Account)
-[PROTOCOL POST](https://github.com/GoryMoon/DIT076-Flow/wiki/Protocol---Post)
+<br>[PROTOCOL ACCOUNT](https://github.com/GoryMoon/DIT076-Flow/wiki/Protocol---Account)
+<br>[PROTOCOL POST](https://github.com/GoryMoon/DIT076-Flow/wiki/Protocol---Post)
 
 ```
 
