@@ -17,9 +17,10 @@ input: -
 output: json [{
 		"ownerid":"123",	// id of user who posted
 		"groupid":"123",	// id of group the post was posted in
-		"id":id,		// id of post
-		"title":title,		// title of post
-		"text":text,		// text of post
+		"id":"123",		// id of post
+		"nick":"abc",		// nick of owner
+		"title":"abc",		// title of post
+		"text":"abc",		// text of post
 		"time":timestamp	// timestamp of when it was posted
 	}, ...] och status: 200 OK
 ##################################################
@@ -44,6 +45,7 @@ output:	json [{
 		"ownerid":"123",	// id of user who posted
 		"groupid":"123",	// id of group the post was posted in
 		"id":"123",		// id of post
+		"nick":"abc",		// Nick of owner
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
 		"time":timestamp 	// timestamp
@@ -66,6 +68,7 @@ output:	json '{
 		"ownerid":"123",	// id of user who posted
 		"groupid":"123",	// id of group the post was posted in
 		"id":"123",		// id of post
+		"nick":"abc",		// Nick of owner
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
 		"time":timestamp 	// timestamp
@@ -88,6 +91,7 @@ output:	json '{
 		"ownerid":"123",	// id of user who posted
 		"groupid":"123",	// id of group the post was posted in
 		"id":"123",		// id of post
+		"nick":"abc",		// Nick of owner
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
 		"time":timestamp	// timestamp of when it was posted
