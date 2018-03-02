@@ -4,6 +4,8 @@ INPUT PROTOCOL: JSON
 (null parameter means IGNORE)
 
 OUTPUT PROTOCOL: JSON
+:::::::::::::::::
+For posts in global space, user group GLOBAL with id 0. (or null as id and server should interpret as 0)
 ```
 ``` as
 ##################################################
