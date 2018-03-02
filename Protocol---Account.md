@@ -5,10 +5,10 @@
 GET localhost:8080/api/user/
 input: -
 output: json [{
-		"id":"123",		// id of user who posted
-		"email":"a@b.c",	// id of group the post was posted in
-		"nick":"abc",		// id of post
-		"password":"abc",	// title of post
+		"id":"123",		// id of account
+		"email":"a@b.c",	// email of account
+		"nick":"abc",		// nick of account
+		"password":"abc",	// password of account
 	}, ...] 
 	status: 200 OK
 ##################################################
