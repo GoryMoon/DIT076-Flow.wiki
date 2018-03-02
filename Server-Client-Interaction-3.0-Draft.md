@@ -1,7 +1,7 @@
 ``` SERVER CLIENT PROTOCOL
 Current HTTP Port configuration: 8080
 INPUT PROTOCOL: JSON
-(null means IGNORE)
+(null parameter means IGNORE)
 
 OUTPUT PROTOCOL: JSON
 ```
