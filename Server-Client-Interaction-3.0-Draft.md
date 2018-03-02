@@ -3,6 +3,51 @@ Current HTTP Port configuration: 8080
 INPUT PROTOCOL: JSON
 OUTPUT PROTOCOL: JSON
 ```
+``` POST PROTOCOL
+##################################################
+##########       GET ALL POSTS (DEV)    ##########
+##################################################
+GET .../api/post/
+input: -
+output: json [{
+		"ownerid":"123",	// id of user who posted
+		"groupid":"123",	// id of group the post was posted in
+		"id":id,			// id of post
+		"title":title,		// title of post
+		"text":text,		// text of post
+		"time":timestamp}, 	// timestamp of when it was posted
+	...] och status: 200 OK
+##################################################
+
+
+
+##################################################
+##########     GET POST(S) (RELEASE)    ##########
+##################################################
+GET .../api/post/
+input:	json '{
+		"userid":"123",		// userid must be valid user				- 401 Not Implemented
+		"ownerid":"123",	// ownerid of post must match completely	- 401 Not Implemented
+		"nick":"xnick",		// nick of poster must contain this string	- 401 Not Implemented
+		"id":"123",			// id of post must match completely			- 401 Not Implemented
+		"title":"abc",		// title of post must contain this string	- 401 Not Implemented
+		"text":"abc",		// text of post must contain this string	- 401 Not Implemented
+		"before":timestamp},// get posts at or before					- 401 Not Implemented
+		"after":timestamp},	// get posts at or after					- 401 Not Implemented
+		"count":"10"		// Max amount to get						- 401 Not Implemented
+	}'
+output:	json [{
+		"ownerid":"123",	// id of user who posted
+		"groupid":"123",	// id of group the post was posted in
+		"id":"123",			// id of post
+		"title":"abc",		// title of post
+		"text":"abc",		// text of post
+		"time":timestamp}, 		// java.util.Date
+	...]
+	status: 200 OK
+##################################################
+```
+
 ``` ACCOUNT PROTOCOL
 // Register
 POST localhost:8080/api/user/register
