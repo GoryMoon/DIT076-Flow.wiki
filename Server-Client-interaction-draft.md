@@ -53,7 +53,7 @@ output: json [{"id":id,"nick":nick,"text":text,"status":status,"time":time}, ...
 
 
 // Create comment
-POST .../api/comment
+POST .../api/comment/create
 input: URL Encoding ?text=x text&postId=(num)&posterId=(mum)
 output: 201 Created
 	eller status: 403 Forbidden
