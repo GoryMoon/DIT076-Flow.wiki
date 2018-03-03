@@ -15,7 +15,7 @@ output: json [{
 ##################################################
 ########## GET ACCOUNT(S)(RELEASE) V1.0 ##########
 ##################################################
-GET localhost:8080/api/account/get/
+POST localhost:8080/api/account/get/
 input:	json '{
 		"userid":"123",		// userid must be valid user			- 401 Not Implemented
 		"groupid":"123",	// user must be in group			- 401 Not Implemented
@@ -33,7 +33,7 @@ output:	json [{
 ##################################################
 ########## LOGIN ACCOUNT (RELEASE) V1.0 ##########
 ##################################################
-GET localhost:8080/api/account/login/
+POST localhost:8080/api/account/login/
 input:	json '{
 		"email":"a@b.c",	// user email			- 401 Not Implemented
 		"password":"123"	// user password		- 401 Not Implemented
@@ -47,7 +47,7 @@ output:	json [{
 ##################################################
 ##########  PUT ACCOUNT  (RELEASE) V1.0 ##########
 ##################################################
-PUT localhost:8080/api/account/put/
+POST localhost:8080/api/account/put/
 input:	json '{
 		"userid":"123",		// userid of editor			- 401 Not Implemented
 		"id":"123",		// id of account			- 401 Not Implemented
