@@ -52,8 +52,8 @@ input:	json '{
 		"status":"hidden"	// status the post will have			- 401 Not Implemented
 	}'
 output:	json '{
-		"ownerid":"123",	// id of user who comment
-		"postid":"123",		// id of post where commented
+		"ownerid":"123",	// id of user who comments
+		"postid":"123",		// id of the commented post
 		"id":"123",		// id of comment
 		"nick":"abc",		// nick of owner
 		"text":"abc",		// text of comment
@@ -68,7 +68,7 @@ output:	json '{
 POST localhost:8080/api/post/post/
 input:	json '{
 		"userid":"123",		// userid must be valid user			- 401 Not Implemented
-		"postid":"123",		// id of group the post will be posted in	- 401 Not Implemented
+		"postid":"123",		// id of the commented post			- 401 Not Implemented
 		"text":"abc",		// text of post					- 401 Not Implemented
 		"status":"visible"	// status the post will have			- 401 Not Implemented
 	}'
