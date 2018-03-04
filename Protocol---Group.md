@@ -73,7 +73,7 @@ output:	json '{
 ##################################################
 
 ##################################################
-##########  JOIN GROUP   (RELEASE) V1.0 ##########
+##########  JOIN GROUP   (RELEASE) V1.1 ##########
 ##################################################
 POST localhost:8080/api/group/join/
 input:	json '{
@@ -81,14 +81,14 @@ input:	json '{
 		"id":"123",		// id of group					- 401 Not Implemented
 	}'
 output:	json '{
-		"memberid":"123",	// id of join request / accepted
-		"status":"pending"	// status of request
+		"userid":"123",		// id of user
+		"id":"123",		// id of group
 	}'
 	status: 200 OK
 ##################################################
 
 ##################################################
-########## INVITE GROUP  (RELEASE) V1.0 ##########
+########## INVITE GROUP  (RELEASE) V1.1 ##########
 ##################################################
 POST localhost:8080/api/group/invite/
 input:	json '{
@@ -97,8 +97,8 @@ input:	json '{
 		"id":"123",		// id of group					- 401 Not Implemented
 	}'
 output:	json '{
-		"memberid":"123",	// id of join request / accepted
-		"status":"pending"	// status of request
+		"inviteid":"123",	// id of invited user
+		"id":"123",		// id of group
 	}'
 	status: 200 OK
 ##################################################
