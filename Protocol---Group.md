@@ -16,7 +16,7 @@ output: json [{
 ##################################################
 ##########  GET GROUP(S) (RELEASE) V1.0 ##########
 ##################################################
-GET localhost:8080/api/comment/get/
+GET localhost:8080/api/group/get/
 input:	json '{
 		"userid":"123",		// userid must be valid user and member		- 401 Not Implemented
 		"ownerid":"123",	// ownerid of group must match completely	- 401 Not Implemented
