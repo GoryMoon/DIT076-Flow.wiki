@@ -8,6 +8,7 @@ output: json [{
 		"ownerid":"123",	// id of owner
 		"id":"123",		// id of group
 		"name":"abc",		// name of group
+		"status":"0",		// Membership status, 0: owner, 1: active member, 2: invited
 		"time":timestamp	// timestamp
 	}, ...] 
 	status: 200 OK
