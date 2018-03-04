@@ -27,7 +27,7 @@ CREATE TABLE comment (
 	text VARCHAR(255) NOT NULL,
 	post INT NOT NULL REFERENCES post(id),
 	commenter INT NOT NULL REFERENCES user(id),
-	status INT NOT NULL, -- Currently: 0 - normal, 1 - censored (Show as "Removed")
+	status INT NOT NULL, -- Currently: 0 - visible, 1 - hidden
 	time DATETIME NOT NULL
 );
 
