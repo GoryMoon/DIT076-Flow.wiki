@@ -5,7 +5,7 @@
 GET localhost:8080/api/group/
 input: -
 output: json [{
-		"ownerid":"123",	// id of owner
+		//"ownerid":"123",	// id of owner - currently there can be 0 to n owners
 		"id":"123",		// id of group
 		"name":"abc",		// name of group
 		"status":"0",		// Membership status, 0: owner, 1: active member, 2: invited
@@ -20,7 +20,7 @@ output: json [{
 GET localhost:8080/api/group/get/
 input:	json '{
 		"userid":"123",		// userid must be valid user and member		- 401 Not Implemented
-		"ownerid":"123",	// ownerid of group must match completely	- 401 Not Implemented
+		//"ownerid":"123",	// ownerid of group must match completely	- 401 Not Implemented
 		"id":"123",		// id of group					- 401 Not Implemented
 		"name":"xgroup",	// name of group contains			- 401 Not Implemented
 		"before":timestamp},	// get groups before				- 401 Not Implemented
@@ -28,7 +28,7 @@ input:	json '{
 		"count":"10"		// Max amount to get				- 401 Not Implemented
 	}'
 output:	json [{
-		"ownerid":"123",	// id of owner
+		//"ownerid":"123",	// id of owner
 		"id":"123",		// id of group
 		"name":"abc",		// name of group
 		"status":"0",		// Membership status, 0: owner, 1: active member, 2: invited
@@ -47,7 +47,7 @@ input:	json '{
 		"name":"xgroup",	// new name of group				- 401 Not Implemented
 	}'
 output:	json '{
-		"ownerid":"123",	// id of owner
+		//"ownerid":"123",	// id of owner
 		"id":"123",		// id of group
 		"name":"xgroup",	// name of group
 		"time":timestamp	// timestamp
