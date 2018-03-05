@@ -44,7 +44,7 @@ output:	json [{
 ##################################################
 ##########  PUT COMMENT  (RELEASE) V3.0 ##########
 ##################################################
-PUT localhost:8080/api/post/put/
+PUT localhost:8080/api/comment/put/
 input:	json '{
 		"userid":"123",		// userid must be valid user and have authority	- 401 Not Implemented
 		"id":"123",		// id of post					- 401 Not Implemented
@@ -65,7 +65,7 @@ output:	json '{
 ##################################################
 ##########  POST COMMENT (RELEASE) V3.0 ##########
 ##################################################
-POST localhost:8080/api/post/post/
+POST localhost:8080/api/comment/post/
 input:	json '{
 		"userid":"123",		// userid must be valid user			- 401 Not Implemented
 		"postid":"123",		// id of the commented post			- 401 Not Implemented
