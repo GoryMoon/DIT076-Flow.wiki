@@ -17,7 +17,7 @@ output: json [{
 ##################################################
 
 ##################################################
-##########  GET POST(S)  (RELEASE) V1.0 ##########
+##########  GET POST(S)  (RELEASE) V3.1 ##########
 ##################################################
 GET localhost:8080/api/post/get/
 input:	json '{
@@ -37,6 +37,7 @@ output:	json [{
 		"groupid":"123",	// id of group the post was posted in
 		"id":"123",		// id of post
 		"nick":"abc",		// Nick of owner
+		"group":"abc",		// Name of group
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
 		"time":timestamp 	// timestamp
@@ -45,7 +46,7 @@ output:	json [{
 ##################################################
 
 ##################################################
-##########  PUT POST     (RELEASE) V1.0 ##########
+##########  PUT POST     (RELEASE) V3.1 ##########
 ##################################################
 PUT localhost:8080/api/post/put/
 input:	json '{
@@ -60,6 +61,7 @@ output:	json '{
 		"groupid":"123",	// id of group the post was posted in
 		"id":"123",		// id of post
 		"nick":"abc",		// Nick of owner
+		"group":"abc",		// Name of group
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
 		"time":timestamp 	// timestamp
@@ -68,7 +70,7 @@ output:	json '{
 ##################################################
 
 ##################################################
-##########  POST POST    (RELEASE) V1.0 ##########
+##########  POST POST    (RELEASE) V3.1 ##########
 ##################################################
 POST localhost:8080/api/post/post/
 input:	json '{
@@ -83,6 +85,7 @@ output:	json '{
 		"groupid":"123",	// id of group the post was posted in
 		"id":"123",		// id of post
 		"nick":"abc",		// Nick of owner
+		"group":"abc",		// Name of group
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
 		"time":timestamp	// timestamp of when it was posted
