@@ -49,7 +49,7 @@ input:	json '{
 		"userid":"123",		// userid must be valid user and have authority	- 401 Not Implemented
 		"id":"123",		// id of post					- 401 Not Implemented
 		"text":"abc",		// text of post					- 401 Not Implemented
-		"status":"hidden"	// status the post will have			- 401 Not Implemented
+		"status":"1"		// status the post will have			- 401 Not Implemented
 	}'
 output:	json '{
 		"ownerid":"123",	// id of user who comments
@@ -70,7 +70,7 @@ input:	json '{
 		"userid":"123",		// userid must be valid user			- 401 Not Implemented
 		"postid":"123",		// id of the commented post			- 401 Not Implemented
 		"text":"abc",		// text of post					- 401 Not Implemented
-		"status":"visible"	// status the post will have			- 401 Not Implemented
+		"status":"0"		// status the post will have			- 401 Not Implemented
 	}'
 output:	json '{
 		"ownerid":"123",	// id of user who comment
