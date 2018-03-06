@@ -88,6 +88,22 @@ output:	json '{
 ##################################################
 
 ##################################################
+########## LEAVE GROUP   (RELEASE) V3.0 ##########
+##################################################
+POST localhost:8080/api/group/leave/
+input:	json '{
+		"userid":"123",		// id of user who "kicks" the user		- 401 Not Implemented
+		"leaveid":"123",	// id of user					- 401 Not Implemented
+		"id":"123",		// id of group					- 401 Not Implemented
+	}'
+output:	json '{
+		"userid":"123",		// id of user
+		"id":"123",		// id of group
+	}'
+	status: 200 OK
+##################################################
+
+##################################################
 ########## INVITE GROUP  (RELEASE) V3.1 ##########
 ##################################################
 POST localhost:8080/api/group/invite/
