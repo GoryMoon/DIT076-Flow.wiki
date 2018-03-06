@@ -92,7 +92,7 @@ output:	json '{
 ##################################################
 POST localhost:8080/api/group/leave/
 input:	json '{
-		"userid":"123",		// id of user who "kicks" the user		- 401 Not Implemented
+		"userid":"123",		// id of user who requests the membership termination	- 401 Not Implemented
 		"leaveid":"123",	// id of user					- 401 Not Implemented
 		"id":"123",		// id of group					- 401 Not Implemented
 	}'
