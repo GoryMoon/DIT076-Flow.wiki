@@ -27,6 +27,7 @@ input:	json '{
 output:	json [{
 		"id":"123",		// id of user
 		"nick":"abc"		// nick of user
+                "email":"a@b.c"         // email of user
 	}, ...]
 	status: 200 OK
 ##################################################
