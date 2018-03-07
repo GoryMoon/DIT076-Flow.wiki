@@ -73,7 +73,7 @@ output:	json '{
 ##################################################
 
 ##################################################
-##########  JOIN GROUP   (RELEASE) V3.1 ##########
+##########  JOIN GROUP   (RELEASE) V3.2 ##########
 ##################################################
 POST localhost:8080/api/group/join/
 input:	json '{
@@ -83,12 +83,13 @@ input:	json '{
 output:	json '{
 		"userid":"123",		// id of user
 		"id":"123",		// id of group
+		"nick":"apa",		// name of user
 	}'
 	status: 200 OK
 ##################################################
 
 ##################################################
-########## LEAVE GROUP   (RELEASE) V3.0 ##########
+########## LEAVE GROUP   (RELEASE) V3.1 ##########
 ##################################################
 POST localhost:8080/api/group/leave/
 input:	json '{
@@ -99,12 +100,13 @@ input:	json '{
 output:	json '{
 		"userid":"123",		// id of user
 		"id":"123",		// id of group
+		"nick":"apa",		// name of user
 	}'
 	status: 200 OK
 ##################################################
 
 ##################################################
-########## INVITE GROUP  (RELEASE) V3.1 ##########
+########## INVITE GROUP  (RELEASE) V3.2 ##########
 ##################################################
 POST localhost:8080/api/group/invite/
 input:	json '{
@@ -115,6 +117,7 @@ input:	json '{
 output:	json '{
 		"inviteid":"123",	// id of invited user
 		"id":"123",		// id of group
+		"nick":"apa",		// name of user
 	}'
 	status: 200 OK
 ##################################################
