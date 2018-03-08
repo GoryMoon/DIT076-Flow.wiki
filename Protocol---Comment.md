@@ -16,7 +16,7 @@ output: json [{
 ##################################################
 
 ##################################################
-########## GET COMMENT(S)(RELEASE) V3.0 ##########
+########## GET COMMENT(S)(RELEASE) V3.1 ##########
 ##################################################
 GET localhost:8080/api/comment/get/
 input:	json '{
@@ -36,6 +36,7 @@ output:	json [{
 		"id":"123",		// id of comment
 		"nick":"abc",		// nick of owner
 		"text":"abc",		// text of comment
+		"status":"0",		// Visibility setting for the comment. 0: Visible, 1: Hidden
 		"time":timestamp	// timestamp of when it was commented
 	}, ...]
 	status: 200 OK
@@ -57,6 +58,7 @@ output:	json '{
 		"id":"123",		// id of comment
 		"nick":"abc",		// nick of owner
 		"text":"abc",		// text of comment
+		"status":"0",		// Visibility setting for the comment. 0: Visible, 1: Hidden
 		"time":timestamp	// timestamp of when it was commented
 	}'
 	status: 200 OK
@@ -78,6 +80,7 @@ output:	json '{
 		"id":"123",		// id of comment
 		"nick":"abc",		// nick of owner
 		"text":"abc",		// text of comment
+		"status":"0",		// Visibility setting for the comment. 0: Visible, 1: Hidden
 		"time":timestamp	// timestamp of when it was commented
 	}'
 	status: 200 OK
