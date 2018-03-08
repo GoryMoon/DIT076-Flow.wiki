@@ -5,7 +5,6 @@ INPUT PROTOCOL: JSON
 
 OUTPUT PROTOCOL: JSON
 :::::::::::::::::
-For posts in global space, user group GLOBAL with id 0. (or null as id and server should interpret as 0)
 If parameter is not implemented then any value other then null will result in 401 Not Implemented
 ```
 
