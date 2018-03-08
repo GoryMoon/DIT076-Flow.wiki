@@ -17,7 +17,7 @@ output: json [{
 ##################################################
 
 ##################################################
-##########  GET POST(S)  (RELEASE) V3.1 ##########
+##########  GET POST(S)  (RELEASE) V3.2 ##########
 ##################################################
 GET localhost:8080/api/post/get/
 input:	json '{
@@ -40,13 +40,14 @@ output:	json [{
 		"group":"abc",		// Name of group
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
+		"status":"0",		// Visibility setting for the post for user with id userid. 0: Visible, 1: Hidden
 		"time":timestamp 	// timestamp
 	}, ...]
 	status: 200 OK
 ##################################################
 
 ##################################################
-##########  PUT POST     (RELEASE) V3.1 ##########
+##########  PUT POST     (RELEASE) V3.2 ##########
 ##################################################
 PUT localhost:8080/api/post/put/
 input:	json '{
@@ -64,13 +65,14 @@ output:	json '{
 		"group":"abc",		// Name of group
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
+		"status":"0",		// Visibility setting for the post for user with id userid. 0: Visible, 1: Hidden
 		"time":timestamp 	// timestamp
 	}'
 	status: 200 OK
 ##################################################
 
 ##################################################
-##########  POST POST    (RELEASE) V3.1 ##########
+##########  POST POST    (RELEASE) V3.2 ##########
 ##################################################
 POST localhost:8080/api/post/post/
 input:	json '{
@@ -88,6 +90,7 @@ output:	json '{
 		"group":"abc",		// Name of group
 		"title":"abc",		// title of post
 		"text":"abc",		// text of post
+		"status":"0",		// Visibility setting for the post for user with id userid. 0: Visible, 1: Hidden
 		"time":timestamp	// timestamp of when it was posted
 	}'
 	status: 200 OK
