@@ -50,11 +50,11 @@ output:	json [{
 ##################################################
 POST localhost:8080/api/account/put/
 input:	json '{
-		"userid":"123",		// userid of editor			- 401 Not Implemented
-		"id":"123",		// id of account			- 401 Not Implemented
-		"email":"a@b.c",	// new email of account			- 401 Not Implemented
-		"nick":"abc",		// new nick of account			- 401 Not Implemented
-		"password":"123"	// new password of account		- 401 Not Implemented
+		"userid":"123",		// userid of editor
+		"id":"123",		// id of account
+		"email":"a@b.c",	// new email of account
+		"nick":"abc",		// new nick of account
+		"password":"123"	// new password of account
 	}'
 output:	json '{
 		"id":"123",		// id of account
@@ -67,9 +67,9 @@ output:	json '{
 ##################################################
 POST localhost:8080/api/account/register/
 input:	json '{
-		"email":"a@b.c",	// email of account			- 401 Not Implemented
-		"nick":"abc",		// nick of account			- 401 Not Implemented
-		"password":"123"	// password of account			- 401 Not Implemented
+		"email":"a@b.c",	// email of account
+		"nick":"abc",		// nick of account
+		"password":"123"	// password of account
 	}'
 output:	json '{
 		"id":"123",		// id of account
