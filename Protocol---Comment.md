@@ -16,9 +16,9 @@ output: json [{
 ##################################################
 
 ##################################################
-########## GET COMMENT(S)(RELEASE) V3.1 ##########
+########## GET COMMENT(S)(RELEASE) V3.2 ##########
 ##################################################
-GET localhost:8080/api/comment/get/
+POST localhost:8080/api/comment/get/
 input:	json '{
 		"userid":"123",		// userid must be valid user			- 401 Not Implemented
 		"ownerid":"123",	// ownerid of comment must match completely	- 401 Not Implemented
@@ -43,9 +43,9 @@ output:	json [{
 ##################################################
 
 ##################################################
-##########  PUT COMMENT  (RELEASE) V3.1 ##########
+##########  PUT COMMENT  (RELEASE) V3.2 ##########
 ##################################################
-PUT localhost:8080/api/comment/put/
+POST localhost:8080/api/comment/put/
 input:	json '{
 		"userid":"123",		// userid must be valid user and have authority	- 401 Not Implemented
 		"id":"123",		// id of post					- 401 Not Implemented
