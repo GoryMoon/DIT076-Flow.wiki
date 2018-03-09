@@ -69,10 +69,10 @@ output:	json '{
 ##################################################
 POST localhost:8080/api/comment/post/
 input:	json '{
-		"userid":"123",		// userid must be valid user			- 401 Not Implemented
-		"postid":"123",		// id of the commented post			- 401 Not Implemented
-		"text":"abc",		// text of post					- 401 Not Implemented
-		"status":"0"		// status the post will have			- 401 Not Implemented
+		"userid":"123",		// userid must be valid user
+		"postid":"123",		// id of the commented post
+		"text":"abc",		// text of post
+		"status":"0"		// status the post will have			- 501 Not Implemented
 	}'
 output:	json '{
 		"ownerid":"123",	// id of user who comment
