@@ -5,7 +5,6 @@
 GET localhost:8080/api/group/
 input: -
 output: json [{
-		//"ownerid":"123",	// id of owner - currently there can be 0 to n owners
 		"id":"123",		// id of group
 		"name":"abc",		// name of group
 		"status":"0",		// Membership status, 0: owner, 1: active member, 2: invited
