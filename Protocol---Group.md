@@ -98,9 +98,9 @@ input:	json '{
 		"id":"123",		// id of group					- 401 Not Implemented
 	}'
 output:	json '{
-		"userid":"123",		// id of user
+		"userid":"123",		// id of user whose membership has been terminated
 		"id":"123",		// id of group
-		"nick":"apa",		// name of user
+		"nick":"apa",		// nick name of user whose membership has been terminated
 	}'
 	status: 200 OK
 ##################################################
@@ -117,7 +117,7 @@ input:	json '{
 output:	json '{
 		"inviteid":"123",	// id of invited user
 		"id":"123",		// id of group
-		"nick":"apa",		// name of user
+		"nick":"apa",		// nick of invited user
 	}'
 	status: 200 OK
 ##################################################
