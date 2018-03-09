@@ -20,15 +20,15 @@ output: json [{
 ##################################################
 POST localhost:8080/api/comment/get/
 input:	json '{
-		"userid":"123",		// userid must be valid user			- 401 Not Implemented
-		"ownerid":"123",	// ownerid of comment must match completely	- 401 Not Implemented
-		"postid":"123",		// post must be in this group			- 401 Not Implemented
-		"nick":"xnick",		// nick of poster must contain this string	- 401 Not Implemented
-		"id":"123",		// id of post must match completely		- 401 Not Implemented
-		"text":"abc",		// text of post must contain this string	- 401 Not Implemented
-		"before":timestamp},	// get posts before				- 401 Not Implemented
-		"after":timestamp},	// get posts after				- 401 Not Implemented
-		"count":"10"		// Max amount to get				- 401 Not Implemented
+		"userid":"123",		// userid must be valid user
+		"ownerid":"123",	// ownerid of comment must match completely
+		"postid":"123",		// id of post must match completely
+		"nick":"xnick",		// nick of poster must contain this string	- 501 Not Implemented
+		"groupid":"123",	// post must be in this group			- 501 Not Implemented
+		"text":"abc",		// text of post must contain this string	- 501 Not Implemented
+		"before":timestamp},	// get posts before				- 501 Not Implemented
+		"after":timestamp},	// get posts after				- 501 Not Implemented
+		"count":"10"		// Max amount to get				- 501 Not Implemented
 	}'
 output:	json [{
 		"ownerid":"123",	// id of user who comment
