@@ -15,9 +15,9 @@ output: json [{
 ##################################################
 
 ##################################################
-##########  GET GROUP(S) (RELEASE) V3.0 ##########
+##########  GET GROUP(S) (RELEASE) V3.1 ##########
 ##################################################
-GET localhost:8080/api/group/get/
+POST localhost:8080/api/group/get/
 input:	json '{
 		"userid":"123",		// userid must be valid user and member		- 401 Not Implemented
 		"ownerid":"123",	// ownerid of group must match completely	- 401 Not Implemented
@@ -38,9 +38,9 @@ output:	json [{
 ##################################################
 
 ##################################################
-##########  PUT GROUP    (RELEASE) V3.0 ##########
+##########  PUT GROUP    (RELEASE) V3.1 ##########
 ##################################################
-PUT localhost:8080/api/group/put/
+POST localhost:8080/api/group/put/
 input:	json '{
 		"userid":"123",		// userid must be valid user and admin		- 401 Not Implemented
 		"id":"123",		// id of group					- 401 Not Implemented
