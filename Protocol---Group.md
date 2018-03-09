@@ -57,8 +57,8 @@ output:	json '{
 ##################################################
 POST localhost:8080/api/group/post/
 input:	json '{
-		"userid":"123",		// userid must be valid user			- 401 Not Implemented
-		"name":"xgroup",	// name of group				- 401 Not Implemented
+		"userid":"123",		// userid must be valid user
+		"name":"xgroup",	// name of group
 	}'
 output:	json '{
 		"id":"123",		// id of group
