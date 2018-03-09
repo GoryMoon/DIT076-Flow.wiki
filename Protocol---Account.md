@@ -36,8 +36,8 @@ output:	json [{
 ##################################################
 POST localhost:8080/api/account/login/
 input:	json '{
-		"email":"a@b.c",	// user email			- 401 Not Implemented
-		"password":"123"	// user password		- 401 Not Implemented
+		"email":"a@b.c",	// user email
+		"password":"123"	// user password
 	}'
 output:	json [{
 		"id":"123",		// id of account
