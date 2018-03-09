@@ -18,13 +18,13 @@ output: json [{
 ##################################################
 POST localhost:8080/api/group/get/
 input:	json '{
-		"userid":"123",		// userid must be valid user and member		- 401 Not Implemented
-		"ownerid":"123",	// ownerid of group must match completely	- 401 Not Implemented
-		"id":"123",		// id of group					- 401 Not Implemented
-		"name":"xgroup",	// name of group contains			- 401 Not Implemented
-		"before":timestamp},	// get groups before				- 401 Not Implemented
-		"after":timestamp},	// get groups after				- 401 Not Implemented
-		"count":"10"		// Max amount to get				- 401 Not Implemented
+		"userid":"123",		// userid must be valid user and member
+		"ownerid":"123",	// ownerid of group must match completely
+		"id":"123",		// id of group
+		"name":"xgroup",	// name of group contains
+		"before":timestamp},	// get groups before				- 501 Not Implemented
+		"after":timestamp},	// get groups after				- 501 Not Implemented
+		"count":"10"		// Max amount to get				- 501 Not Implemented
 	}'
 output:	json [{
 		"id":"123",		// id of group
