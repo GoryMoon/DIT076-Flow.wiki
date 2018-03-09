@@ -27,7 +27,6 @@ input:	json '{
 		"count":"10"		// Max amount to get				- 401 Not Implemented
 	}'
 output:	json [{
-		//"ownerid":"123",	// id of owner - currently there can be 0 to n owners
 		"id":"123",		// id of group
 		"name":"abc",		// name of group
 		"status":"0",		// Membership status, 0: owner, 1: active member, 2: invited
@@ -46,7 +45,6 @@ input:	json '{
 		"name":"xgroup",	// new name of group				- 401 Not Implemented
 	}'
 output:	json '{
-		//"ownerid":"123",	// id of owner - currently there can be 0 to n owners
 		"id":"123",		// id of group
 		"name":"xgroup",	// name of group
 		"time":timestamp	// timestamp
@@ -63,7 +61,6 @@ input:	json '{
 		"name":"xgroup",	// name of group				- 401 Not Implemented
 	}'
 output:	json '{
-		//"ownerid":"123",	// id of owner - currently there can be 0 to n owners
 		"id":"123",		// id of group
 		"name":"xgroup",	// name of group
 		"time":timestamp	// timestamp
