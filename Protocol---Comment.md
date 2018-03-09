@@ -47,10 +47,10 @@ output:	json [{
 ##################################################
 POST localhost:8080/api/comment/put/
 input:	json '{
-		"userid":"123",		// userid must be valid user and have authority	- 401 Not Implemented
-		"id":"123",		// id of post					- 401 Not Implemented
-		"text":"abc",		// text of post					- 401 Not Implemented
-		"status":"1"		// status the post will have			- 401 Not Implemented
+		"userid":"123",		// userid must be valid user and have authority
+		"id":"123",		// id of post
+		"text":"abc",		// text of post					- 501 Not Implemented
+		"status":"1"		// status the post will have
 	}'
 output:	json '{
 		"ownerid":"123",	// id of user who comments
