@@ -21,7 +21,7 @@ output: json [{
 POST localhost:8080/api/comment/get/
 input:	json '{
 		"userid":"123",		// userid must be valid user
-		"ownerid":"123",	// ownerid of comment must match completely
+		"ownerid":"123",	// ownerid of comment must match completely	- 501 Not Implemented
 		"postid":"123",		// id of post must match completely
 		"nick":"xnick",		// nick of poster must contain this string	- 501 Not Implemented
 		"groupid":"123",	// post must be in this group			- 501 Not Implemented
