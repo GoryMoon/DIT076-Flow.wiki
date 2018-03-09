@@ -40,9 +40,9 @@ output:	json [{
 ##################################################
 POST localhost:8080/api/group/put/
 input:	json '{
-		"userid":"123",		// userid must be valid user and admin		- 401 Not Implemented
-		"id":"123",		// id of group					- 401 Not Implemented
-		"name":"xgroup",	// new name of group				- 401 Not Implemented
+		"userid":"123",		// userid must be valid user and owner
+		"id":"123",		// id of group
+		"name":"xgroup",	// new name of group
 	}'
 output:	json '{
 		"id":"123",		// id of group
