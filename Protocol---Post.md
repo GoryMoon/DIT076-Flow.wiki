@@ -19,7 +19,7 @@ output: json [{
 ##################################################
 ##########  GET POST(S)  (RELEASE) V3.2 ##########
 ##################################################
-GET localhost:8080/api/post/get/
+POST localhost:8080/api/post/get/
 input:	json '{
 		"userid":"123",		// userid must be valid user			- 401 Not Implemented
 		"ownerid":"123",	// ownerid of post must match completely	- 401 Not Implemented
@@ -49,7 +49,7 @@ output:	json [{
 ##################################################
 ##########  PUT POST     (RELEASE) V3.2 ##########
 ##################################################
-PUT localhost:8080/api/post/put/
+POST localhost:8080/api/post/put/
 input:	json '{
 		"userid":"123",		// userid must be valid user and have authority	- 401 Not Implemented
 		"id":"123",		// id of post to modify				- 401 Not Implemented
