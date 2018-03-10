@@ -47,9 +47,9 @@ output:	json [{
 ##################################################
 
 ##################################################
-##########  PUT POST     (RELEASE) V3.2 ##########
+##########  PUT POST     (RELEASE) V3.3 ##########
 ##################################################
-POST localhost:8080/api/post/put/
+PUT localhost:8080/api/post/put/
 input:	json '{
 		"userid":"123",		// userid must be valid user and have authority	- 401 Not Implemented
 		"id":"123",		// id of post to modify				- 401 Not Implemented
