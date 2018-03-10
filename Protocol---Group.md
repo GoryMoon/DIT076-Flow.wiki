@@ -73,8 +73,8 @@ output:	json '{
 ##################################################
 POST localhost:8080/api/group/join/
 input:	json '{
-		"userid":"123",		// id of user					- 401 Not Implemented
-		"id":"123",		// id of group					- 401 Not Implemented
+		"userid":"123",		// id of user
+		"id":"123",		// id of group
 	}'
 output:	json '{
 		"userid":"123",		// id of user
@@ -89,9 +89,9 @@ output:	json '{
 ##################################################
 POST localhost:8080/api/group/leave/
 input:	json '{
-		"userid":"123",		// id of user who requests the membership termination	- 401 Not Implemented
-		"leaveid":"123",	// id of user					- 401 Not Implemented
-		"id":"123",		// id of group					- 401 Not Implemented
+		"userid":"123",		// id of user who requests the membership termination
+		"leaveid":"123",	// id of user
+		"id":"123",		// id of group
 	}'
 output:	json '{
 		"userid":"123",		// id of user whose membership has been terminated
@@ -106,9 +106,9 @@ output:	json '{
 ##################################################
 POST localhost:8080/api/group/invite/
 input:	json '{
-		"userid":"123",		// userid must be valid user and admin		- 401 Not Implemented
-		"inviteid":"123",	// id of invited user				- 401 Not Implemented
-		"id":"123",		// id of group					- 401 Not Implemented
+		"userid":"123",		// userid must be valid user and owner
+		"inviteid":"123",	// id of invited user
+		"id":"123",		// id of group
 	}'
 output:	json '{
 		"inviteid":"123",	// id of invited user
