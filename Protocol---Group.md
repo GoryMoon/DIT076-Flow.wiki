@@ -36,9 +36,9 @@ output:	json [{
 ##################################################
 
 ##################################################
-##########  PUT GROUP    (RELEASE) V3.1 ##########
+##########  PUT GROUP    (RELEASE) V3.2 ##########
 ##################################################
-POST localhost:8080/api/group/put/
+PUT localhost:8080/api/group/put/
 input:	json '{
 		"userid":"123",		// userid must be valid user and owner
 		"id":"123",		// id of group
