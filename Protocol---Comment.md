@@ -43,9 +43,9 @@ output:	json [{
 ##################################################
 
 ##################################################
-##########  PUT COMMENT  (RELEASE) V3.2 ##########
+##########  PUT COMMENT  (RELEASE) V3.3 ##########
 ##################################################
-POST localhost:8080/api/comment/put/
+PUT localhost:8080/api/comment/put/
 input:	json '{
 		"userid":"123",		// userid must be valid user and have authority
 		"id":"123",		// id of post
