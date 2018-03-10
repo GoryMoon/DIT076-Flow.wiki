@@ -46,9 +46,9 @@ output:	json [{
 	status: 200 OK
 ##################################################
 ##################################################
-##########  PUT ACCOUNT  (RELEASE) V3.0 ##########
+##########  PUT ACCOUNT  (RELEASE) V3.1 ##########
 ##################################################
-POST localhost:8080/api/account/put/
+PUT localhost:8080/api/account/put/
 input:	json '{
 		"userid":"123",		// userid of editor
 		"id":"123",		// id of account
