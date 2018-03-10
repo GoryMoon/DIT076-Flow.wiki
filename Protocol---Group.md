@@ -102,18 +102,19 @@ output:	json '{
 ##################################################
 
 ##################################################
-########## INVITE GROUP  (RELEASE) V3.2 ##########
+########## INVITE GROUP  (RELEASE) V3.3 ##########
 ##################################################
 POST localhost:8080/api/group/invite/
 input:	json '{
 		"userid":"123",		// userid must be valid user and owner
 		"inviteid":"123",	// id of invited user
+		"invitenick":apa",	// nickname of invited user
 		"id":"123",		// id of group
 	}'
 output:	json '{
 		"inviteid":"123",	// id of invited user
 		"id":"123",		// id of group
-		"nick":"apa",		// nick of invited user
+		"nick":"apa",		// nickname of invited user
 	}'
 	status: 200 OK
 ##################################################
