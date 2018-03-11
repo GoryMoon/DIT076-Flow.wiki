@@ -5,7 +5,7 @@ INPUT PROTOCOL: JSON
 
 OUTPUT PROTOCOL: JSON
 :::::::::::::::::
-If parameter is not implemented then any value other then null will result in 401 Not Implemented
+If parameter is not implemented then any value other then null will result in 501 Not Implemented
 ```
 
 <br>[PROTOCOL ACCOUNT](https://github.com/GoryMoon/DIT076-Flow/wiki/Protocol---Account)
