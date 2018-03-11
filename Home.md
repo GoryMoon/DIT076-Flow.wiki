@@ -6,7 +6,7 @@ Projektets mål är en web-applikation som tillåter användare att via en web-s
 
 Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks “vägg”, det vill säga ett slags meddelandeflöde.
 
-Skärmbild på applikationens första sida efter inloggning:
+### Skärmbild på applikationens första sida efter inloggning:
 ![Page](https://github.com/GoryMoon/DIT076-Flow/blob/master/wiki_files/PAGE.png)
 
 ## Struktur
