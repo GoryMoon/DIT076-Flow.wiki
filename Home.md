@@ -15,6 +15,7 @@ Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks �
 ![Structure](https://github.com/GoryMoon/DIT076-Flow/blob/master/wiki_files/Structure.png)
 
 [Klientstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/Client-Structure)
+[Serverstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/Serverstruktur)
 
 ## Användningsfall:
 * En användare kan registrera sig, med i varje fall användarnamn och lösen, men möjligtvis även med e-post och annan data som till exempel för- och efternamn.
