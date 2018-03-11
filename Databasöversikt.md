@@ -46,11 +46,4 @@ CREATE TABLE hiddenpost (
 	PRIMARY KEY(USER_ID, POST_ID)
 );
 
-
-////
-CREATE TABLE users_in_group (
-        user users,
-        ...
-)
-
 ```
