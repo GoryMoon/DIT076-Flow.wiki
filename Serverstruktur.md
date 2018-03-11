@@ -4,7 +4,7 @@ Serverstrukturen utgörs av en JEE RESTful backend med följande delar:
 
 ## Entity-klasser
 
-Utgörs av en uppsättning klasser som representerar problemdomänen, anslagstaveltjänsten Flow.
+Utgörs av en uppsättning klasser som representerar problemdomänen, anslagsflödestjänsten Flow.
 
 ### User
 
