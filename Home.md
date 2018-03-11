@@ -11,7 +11,7 @@ Skärmbild på applikationens första sida efter inloggning:
 
 ## Struktur
 
-Övergripande arkitektur
+### Övergripande arkitektur
 
 ![Structure](https://github.com/GoryMoon/DIT076-Flow/blob/master/wiki_files/Structure.png)
 
