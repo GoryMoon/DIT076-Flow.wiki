@@ -39,3 +39,18 @@ UserRegistry, UserGroupRegistry, PostRegistry, CommentRegistry, MembershipRegist
 Samtliga ärver nödvändig grundläggande och generell funktionalitet av AbstractQuery och AbstractDAO vars utförande det har funnits föga anledning att förändra, med undantag för tillägg av funktionalitet som modifierar cachningsbeteendet.
 
 ## Java API for RESTful WS resource-klasser
+
+Resursklasserna representerar de "resurser" som webtjänsten exponerar för klienter och tillgängliggör metoder för. Detaljer beträffande vilka metoder som tillgängliggörs för resurserna finns på [länk]. Flow har följande resursklasser:
+
+AccountResource: Användarkonto
+
+UserGroupResource: Användargrupp
+
+PostResource: Anslag	
+
+CommentResource: Kommentar
+
+MembershipResource: Medlemskap - erbjuder endast funktionalitet för testning, i den slugiltliga version hanteras medlemskap med UserGroupResource.
+
+UserResource: En användare - erbjuder endast funktionalitet för testning, i den slugiltliga version hanteras användare med AccountResource.
+
