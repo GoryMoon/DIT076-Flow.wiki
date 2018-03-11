@@ -33,7 +33,9 @@ Utgör en döljningsrelation mellan en användare och ett anslag. Håller reda p
 ## Session beans
 
 Abstraherar bort komplexitet i applikationen, särskilt vad gäller interaktionen med Java Persistance API:et. De utgöras av följande klasser, som motsvarar entity-klasserna:
+
 UserRegistry, UserGroupRegistry, PostRegistry, CommentRegistry, MembershipRegistry, HiddenPostRegistry.
+
 Samtliga ärver nödvändig grundläggande och generell funktionalitet av AbstractQuery och AbstractDAO vars utförande det har funnits föga anledning att förändra, med undantag för tillägg av funktionalitet som modifierar cachningsbeteendet.
 
-Java API for RESTful WS resource-klasser
+## Java API for RESTful WS resource-klasser
