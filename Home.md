@@ -9,6 +9,7 @@ Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks �
 ## Användningsfall:
 * En användare kan registrera sig, med i varje fall användarnamn och lösen, men möjligtvis även med e-post och annan data som till exempel för- och efternamn.
 * En användare ska kunna logga in.
+* En användare ska kunna logga ut.
 * En användare ska kunna lösa andra användares anslag.
 * En användare ska kunna kommentera anslag.
 * En användare ska kunna “öppna” anslag och läsa eventuella kommentarer.
@@ -22,8 +23,9 @@ Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks �
 * Sekundärt: En gruppägare ska kunna avsluta medlemmars medlemskap.
 * Sekundärt: En användare ska kunna “ta bort” kommentarer på eget anslag. “Borttagen” kommentar ska finnas kvar men ska endast utgöras av text som indikerar att det är borttaget.
 * Sekundärt: En användare ska kunna dölja anslag.
-* En användare ska kunna logga ut.
 * Sekundärt: En användare ska kunna uppdatera sina uppgifter, dock inte inloggningsnamnet.
 * Det ska finnas en “standardgrupp”, exempelvis “public”, som alla är medlemmar i och som anslag är associerade med automatiskt om inget annat anges.
 * Sekundärt: En användare ska kunna byta lösenord.
+
+Lämnas för "vidareutveckling":
 * Sekundärt: En användare ska kunna byta sitt lösenord med hjälp av lösning som involverar e-postmeddelande. 
