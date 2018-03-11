@@ -15,6 +15,7 @@ Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks ‚Ä
 ![Structure](https://github.com/GoryMoon/DIT076-Flow/blob/master/wiki_files/Structure.png)
 
 [Klientstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/Client-Structure)
+
 [Serverstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/Serverstruktur)
 
 ## Anv√§ndningsfall:
