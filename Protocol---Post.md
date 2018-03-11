@@ -76,11 +76,11 @@ output:	json '{
 ##################################################
 POST localhost:8080/api/post/post/
 input:	json '{
-		"userid":"123",		// userid must be valid user			- 401 Not Implemented
-		"groupid":"123",	// id of group the post will be posted in	- 401 Not Implemented
-		"title":"abc",		// title of post				- 401 Not Implemented
-		"text":"abc",		// text of post					- 401 Not Implemented
-		"status":"visible"	// status the post will have			- 401 Not Implemented
+		"userid":"123",		// userid must be valid user
+		"groupid":"123",	// id of group the post will be posted in
+		"title":"abc",		// title of post
+		"text":"abc",		// text of post
+		"status":"visible"	// status the post will have			- 501 Not Implemented
 	}'
 output:	json '{
 		"ownerid":"123",	// id of user who posted
