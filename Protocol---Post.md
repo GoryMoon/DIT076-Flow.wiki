@@ -21,16 +21,16 @@ output: json [{
 ##################################################
 POST localhost:8080/api/post/get/
 input:	json '{
-		"userid":"123",		// userid must be valid user			- 401 Not Implemented
-		"ownerid":"123",	// ownerid of post must match completely	- 401 Not Implemented
-		"groupid":"123",	// post must be in this group			- 401 Not Implemented
-		"nick":"xnick",		// nick of poster must contain this string	- 401 Not Implemented
-		"id":"123",		// id of post must match completely		- 401 Not Implemented
-		"title":"abc",		// title of post must contain this string	- 401 Not Implemented
-		"text":"abc",		// text of post must contain this string	- 401 Not Implemented
-		"before":timestamp},	// get posts at or before			- 401 Not Implemented
-		"after":timestamp},	// get posts at or after			- 401 Not Implemented
-		"count":"10"		// Max amount to get				- 401 Not Implemented
+		"userid":"123",		// userid must be valid user
+		"ownerid":"123",	// ownerid of post must match completely
+		"groupid":"123",	// post must be in this group
+		"nick":"xnick",		// nick of poster must contain this string	- 501 Not Implemented
+		"id":"123",		// id of post must match completely		- 501 Not Implemented
+		"title":"abc",		// title of post must contain this string	- 501 Not Implemented
+		"text":"abc",		// text of post must contain this string	- 501 Not Implemented
+		"before":timestamp},	// get posts at or before			
+		"after":timestamp},	// get posts at or after			
+		"count":"10"		// Max amount to get				
 	}'
 output:	json [{
 		"ownerid":"123",	// id of user who posted
@@ -51,11 +51,11 @@ output:	json [{
 ##################################################
 PUT localhost:8080/api/post/put/
 input:	json '{
-		"userid":"123",		// userid must be valid user and have authority	- 401 Not Implemented
-		"id":"123",		// id of post to modify				- 401 Not Implemented
-		"title":"abc",		// title of post will be this string		- 401 Not Implemented
-		"text":"abc",		// text of post will be this string		- 401 Not Implemented
-		"status":"hidden"	// status the post will have			- 401 Not Implemented
+		"userid":"123",		// userid must be valid user and have authority
+		"id":"123",		// id of post to modify	
+		"title":"abc",		// title of post will be this string		- 501 Not Implemented
+		"text":"abc",		// text of post will be this string		- 501 Not Implemented
+		"status":"hidden"	// status the post will have
 	}'
 output:	json '{
 		"ownerid":"123",	// id of user who posted
