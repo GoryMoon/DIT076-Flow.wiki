@@ -40,7 +40,7 @@ Samtliga ärver nödvändig grundläggande och generell funktionalitet av Abstra
 
 ## Java API for RESTful WS resource-klasser
 
-Resursklasserna representerar de "resurser" som webtjänsten exponerar för klienter och tillgängliggör metoder för. Detaljer beträffande vilka metoder som tillgängliggörs för resurserna finns på [länk]. Flow har följande resursklasser:
+Resursklasserna representerar de "resurser" som webtjänsten exponerar för klienter och tillgängliggör metoder för. Detaljer beträffande vilka metoder som tillgängliggörs för resurserna finn [här](https://github.com/GoryMoon/DIT076-Flow/wiki/Server-Client-Interaction-3.0-Draft). Flow har följande resursklasser:
 
 AccountResource: Användarkonto
 
