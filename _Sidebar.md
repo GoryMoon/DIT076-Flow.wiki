@@ -1,5 +1,5 @@
 ### [Home](https://github.com/GoryMoon/DIT076-Flow/wiki)
-### [Client structure](https://github.com/GoryMoon/DIT076-Flow/wiki/Client-Structure)
+### [Klientstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/Client-Structure)
 ### [Serverstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/Serverstruktur)
 ### [Web service](https://github.com/GoryMoon/DIT076-Flow/wiki/Web-service)
 ### [Client-Plugins](https://github.com/GoryMoon/DIT076-Flow/wiki/Client-Plugins)
