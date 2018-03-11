@@ -1,4 +1,4 @@
-``` SERVER CLIENT PROTOCOL
+``` WEB SERVICE PROTOCOL
 Current HTTP Port configuration: 8080
 INPUT PROTOCOL: JSON
 (null parameter means IGNORE)
