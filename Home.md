@@ -6,6 +6,9 @@ Projektets mål är en web-applikation som tillåter användare att via en web-s
 
 Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks “vägg”, det vill säga ett slags meddelandeflöde.
 
+## Struktur
+[Klient struktur](https://github.com/GoryMoon/DIT076-Flow/wiki/Client-Structure)
+
 ## Användningsfall:
 * En användare kan registrera sig, med i varje fall användarnamn och lösen, men möjligtvis även med e-post och annan data som till exempel för- och efternamn.
 * En användare ska kunna logga in.
