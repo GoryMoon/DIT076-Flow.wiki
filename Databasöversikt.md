@@ -1,47 +1,49 @@
 ```sql
 CREATE TABLE user (
-	id INT PRIMARY KEY AUTO_INCREMENT,
-	email VARCHAR(255) NOT NULL UNIQUE,
-	nick VARCHAR(255) NOT NULL UNIQUE,
-	password VARCHAR(255) NOT NULL,
-	time DATETIME
+	ID int(11) PRIMARY KEY,
+	EMAIL varchar(255) NOT NULL UNIQUE,
+	NICK varchar(255) NOT NULL UNIQUE,
+	PASSWORD varchar(255) NOT NULL,
+	TIME datetime NOT NULL
 );
 
-CREATE TABLE userGroup (
-	id INT PRIMARY KEY AUTO_INCREMENT,
-	name varchar(255) NOT NULL UNIQUE,
-	owner INT REFERENCES user(id),
-        time DATETIME
+CREATE TABLE usergroup (
+	ID int(11) PRIMARY KEY,
+	NAME varchar(255) NOT NULL UNIQUE,
+        TIME datetime NOT NULL
 );
 
 CREATE TABLE post (
-	id INT PRIMARY KEY AUTO_INCREMENT,	
-	title VARCHAR(255) NOT NULL,
-	text VARCHAR(255) NOT NULL,
-	poster INT NOT NULL REFERENCES user(id),
-	userGroup INT NOT NULL REFERENCES userGroup(id)
+	ID int(11) PRIMARY KEY AUTO_INCREMENT,	
+	TITLE varchar(255) NOT NULL,
+	TEXT varchar(255) NOT NULL,
+	POSTER int(11) NOT NULL REFERENCES user(ID),
+	USERGROUP int(11) NOT NULL REFERENCES usergroup(ID),
+        TIME datetime NOT NULL
 );
 
 CREATE TABLE comment (
-	id INT PRIMARY KEY AUTO_INCREMENT,
-	text VARCHAR(255) NOT NULL,
-	post INT NOT NULL REFERENCES post(id),
-	commenter INT NOT NULL REFERENCES user(id),
-	status INT NOT NULL, -- Currently: 0 - visible, 1 - hidden
-	time DATETIME NOT NULL
+	ID int(11) PRIMARY KEY AUTO_INCREMENT,
+	TEXT varchar(255) NOT NULL,
+	POST int(11) NOT NULL REFERENCES post(ID),
+	COMMENTER int(11) NOT NULL REFERENCES user(ID),
+	STATUS int(11) NOT NULL,
+	TIME datetime NOT NULL
 );
 
-CREATE TABLE groupMembership (
-	userId INT REFERENCES user(id),
-	groupId INT REFERENCES userGroup(id),
-	status INT NOT NULL, -- Currently: 0 - owner, 1 - active member, 2 - invited
-	PRIMARY KEY(userId, groupId)
+CREATE TABLE membership (
+	USER_ID int(11) REFERENCES user(ID),
+	USERGROUP_ID int(11) REFERENCES usergroup(ID),
+	STATUS int(11) NOT NULL,
+	TIME datetime NOT NULL,
+	PRIMARY KEY(USER_ID, USERGROUP_ID)
 );
 
-CREATE TABLE hiddenPost (
-	userId INT REFERENCES user(id),
-	postId INT REFERENCES post(id),
-	PRIMARY KEY(userId, postId)
+CREATE TABLE hiddenpost (
+	USER_ID int(11) REFERENCES user(ID),
+	POST_ID int(11) REFERENCES post(ID),
+	TIME datetime NOT NULL,
+	PRIMARY KEY(USER_ID, POST_ID)
 );
 
 
