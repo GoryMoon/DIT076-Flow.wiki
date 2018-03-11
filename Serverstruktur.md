@@ -1,4 +1,4 @@
-#Serverstruktur
+# Serverstruktur
 
 Serverstrukturen utgörs av en JEE RESTful backend med följande delar:
 
