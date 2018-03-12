@@ -1,5 +1,5 @@
 
-# Projekt i DAT076: Web-applikationer
+# DAT076: Web-applikationer - Projekt
 # Flow
 
 ## Vision
