@@ -19,9 +19,9 @@ Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks â€
 
 [Serverstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/Serverstruktur)
 
-[Klientplugin](https://github.com/GoryMoon/DIT076-Flow/wiki/Client-Plugins)
-
 [Web service](https://github.com/GoryMoon/DIT076-Flow/wiki/web-service)
+
+[Klientplugin](https://github.com/GoryMoon/DIT076-Flow/wiki/Client-Plugins)
 
 [Databasstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/databasstruktur)
 
