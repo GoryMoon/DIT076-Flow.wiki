@@ -21,6 +21,8 @@ Med andra ord ska web-applikationen fylla en funktion som motsvarar Facebooks �
 
 [Web service](https://github.com/GoryMoon/DIT076-Flow/wiki/web-service)
 
+[Databasstruktur](https://github.com/GoryMoon/DIT076-Flow/wiki/databasstruktur)
+
 ## Användningsfall:
 * En användare kan registrera sig, med i varje fall användarnamn och lösen, men möjligtvis även med e-post och annan data som till exempel för- och efternamn.
 * En användare ska kunna logga in.
