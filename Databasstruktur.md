@@ -1,3 +1,4 @@
+![](https://github.com/GoryMoon/DIT076-Flow/blob/master/Entity%20Relationship-diagram.png)
 ```sql
 CREATE TABLE user (
 	ID int(11) PRIMARY KEY,
