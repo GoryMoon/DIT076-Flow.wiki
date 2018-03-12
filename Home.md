@@ -1,5 +1,6 @@
-# Projektunderlag
-# DAT076: Web-applikationer
+
+# Projekt i DAT076: Web-applikationer
+# Flow
 
 ## Vision
 Projektets mål är en web-applikation som tillåter användare att via en web-sida anslå meddelanden, eller “händelser”, samt ta del och kommentera vad andra användare har anslagit. För att kunna använda tjänsten behöver användare logga in.
